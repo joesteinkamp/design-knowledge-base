@@ -4,7 +4,7 @@ baseurl: ""
 
 # Google Analytics 4 measurement ID (G-XXXXXXXXXX). Leave empty to disable tracking.
 # Only rendered in production builds (GitHub Pages), not local `jekyll serve`.
-google_analytics: ""
+google_analytics: "G-5770WNB8RS"
 
 
 # jekyll-seo-tag onward are GitHub Pages defaults, listed explicitly so local builds match production.
