@@ -2,6 +2,10 @@ title: Design Knowledge Base
 description: An open-source design documentation repository to provide a central location for design education.
 baseurl: ""
 
+# Google Analytics 4 measurement ID (G-XXXXXXXXXX). Leave empty to disable tracking.
+# Only rendered in production builds (GitHub Pages), not local `jekyll serve`.
+google_analytics: ""
+
 
 # jekyll-seo-tag onward are GitHub Pages defaults, listed explicitly so local builds match production.
 plugins:
